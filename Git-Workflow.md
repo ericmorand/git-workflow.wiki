@@ -76,5 +76,3 @@ git push origin HEAD
 ## Working on an unplanned release issue
 
 [TBD]
-
-© 2020 Nightly Commit. All rights reserved. | Powered by Wiki.js
