@@ -13,7 +13,10 @@ git fetch origin sprint/current
 > At that point, being the latest fetched branch, origin/sprint/current is also available under the name FETCH_HEAD.
 
 2. Create a branch from the base branch.
+
+```shell
 git checkout -b [name of the branch] FETCH_HEAD
+```
 
 ### Daily routine
 
