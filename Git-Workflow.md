@@ -6,7 +6,7 @@
 
 1. Update your local copy of the base branch.
 
-```sh
+```shell
 git fetch origin sprint/current
 ```
 
